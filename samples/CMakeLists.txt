@@ -32,7 +32,7 @@ endif()
 # tutorial 1
 add_executable(
   Karto_Tutorial1
-  samples/tutorial1.cpp
+  tutorial1.cpp
 )
 
 target_link_libraries(Karto_Tutorial1 karto)
@@ -48,9 +48,9 @@ include_directories(${EIGEN3_INCLUDE_DIRS})
 
 add_executable(
   Karto_Tutorial2
-  samples/tutorial2.cpp
-  samples/SpaSolver.h
-  samples/SpaSolver.cpp
+  tutorial2.cpp
+  SpaSolver.h
+  SpaSolver.cpp
 )
 
 target_link_libraries(Karto_Tutorial2 karto ${catkin_LIBRARIES} ${Eigen_LIBRARIES})
